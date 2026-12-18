@@ -1,0 +1,21 @@
+/target
+.env
+dist/
+.majlis-public
+
+# Local credentials and signing material
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+key.properties
+local.properties
+google-services.json
+GoogleService-Info.plist
+*.apk
+*.aab

@@ -1,0 +1,46 @@
+name: majlis
+description: Saudi Majlis games
+publish_to: none
+version: 2.0.0+10
+environment:
+  sdk: ^3.6.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  flame: ^1.26.1
+  ffi: ^2.1.4
+  archive: ^4.0.4
+  crypto: ^3.0.6
+  cryptography: ^2.7.0
+  dio: ^5.8.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  bonsoir: ^5.1.10
+  flutter_ble_peripheral: ^1.2.6
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.7
+  livekit_client: ^2.4.8
+  in_app_purchase: ^3.2.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+  fonts:
+    - family: Jakarta
+      fonts:
+        - asset: fonts/Jakarta.ttf
+    - family: Plex
+      fonts:
+        - asset: fonts/Plex.ttf
+    - family: Symbols
+      fonts:
+        - asset: fonts/Symbols.ttf

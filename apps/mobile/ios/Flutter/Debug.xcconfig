@@ -1,0 +1,2 @@
+#include "Generated.xcconfig"
+OTHER_LDFLAGS = $(inherited) -force_load "$(SRCROOT)/../../../target/aarch64-apple-ios/release/libmajlis_engine.a" -Wl,-exported_symbol,_majlis_call -Wl,-exported_symbol,_majlis_free

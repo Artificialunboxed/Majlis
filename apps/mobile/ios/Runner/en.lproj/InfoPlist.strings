@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Majlis";
+"NSBluetoothAlwaysUsageDescription" = "Discover nearby tables.";
+"NSCameraUsageDescription" = "Scan a nearby invitation or share video in private rooms.";
+"NSContactsUsageDescription" = "Match friends when you sync contacts.";
+"NSLocalNetworkUsageDescription" = "Join a table over local Wi-Fi.";
+"NSMicrophoneUsageDescription" = "Talk to invited players in a private Majlis.";

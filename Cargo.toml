@@ -1,0 +1,5 @@
+[workspace]
+members = ["engine","services/api-game-server"]
+resolver = "3"
+[profile.dev]
+debug = 0

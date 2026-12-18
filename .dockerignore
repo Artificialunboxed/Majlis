@@ -1,0 +1,4 @@
+*
+!Cargo.*
+!engine/**
+!services/api-game-server/**

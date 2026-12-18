@@ -1,0 +1,5402 @@
+[
+ {
+  "subject": "math",
+  "question": [
+   "12 × 3",
+   "12 × 3"
+  ],
+  "answers": [
+   "35",
+   "38",
+   "37",
+   "36"
+  ],
+  "correct": 3,
+  "explanation": [
+   "12 × 3 = 36",
+   "12 × 3 = 36"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "36 ÷ 3",
+   "36 ÷ 3"
+  ],
+  "answers": [
+   "12",
+   "14",
+   "11",
+   "13"
+  ],
+  "correct": 0,
+  "explanation": [
+   "12 × 3 = 36",
+   "12 × 3 = 36"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 48",
+   "٢٥٪ من 48"
+  ],
+  "answers": [
+   "12",
+   "13",
+   "11",
+   "14"
+  ],
+  "correct": 0,
+  "explanation": [
+   "48 ÷ 4 = 12",
+   "48 ÷ 4 = 12"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 12 × 3 rectangle",
+   "مساحة مستطيل أبعاده 12 × 3"
+  ],
+  "answers": [
+   "38",
+   "35",
+   "36",
+   "37"
+  ],
+  "correct": 2,
+  "explanation": [
+   "12 × 3 = 36",
+   "12 × 3 = 36"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 12 × 3 rectangle",
+   "محيط مستطيل أبعاده 12 × 3"
+  ],
+  "answers": [
+   "29",
+   "32",
+   "31",
+   "30"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (12 + 3) = 30",
+   "2 × (12 + 3) = 30"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "12/10 + 0.3",
+   "12/10 + 0.3"
+  ],
+  "answers": [
+   "0.5",
+   "2.5",
+   "1.5",
+   "3.5"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(12 + 3) ÷ 10 = 1.5",
+   "(12 + 3) ÷ 10 = 1.5"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "13 × 4",
+   "13 × 4"
+  ],
+  "answers": [
+   "54",
+   "53",
+   "52",
+   "51"
+  ],
+  "correct": 2,
+  "explanation": [
+   "13 × 4 = 52",
+   "13 × 4 = 52"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "52 ÷ 4",
+   "52 ÷ 4"
+  ],
+  "answers": [
+   "13",
+   "15",
+   "14",
+   "12"
+  ],
+  "correct": 0,
+  "explanation": [
+   "13 × 4 = 52",
+   "13 × 4 = 52"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 52",
+   "٢٥٪ من 52"
+  ],
+  "answers": [
+   "14",
+   "13",
+   "12",
+   "15"
+  ],
+  "correct": 1,
+  "explanation": [
+   "52 ÷ 4 = 13",
+   "52 ÷ 4 = 13"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 13 × 4 rectangle",
+   "مساحة مستطيل أبعاده 13 × 4"
+  ],
+  "answers": [
+   "54",
+   "53",
+   "52",
+   "51"
+  ],
+  "correct": 2,
+  "explanation": [
+   "13 × 4 = 52",
+   "13 × 4 = 52"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 13 × 4 rectangle",
+   "محيط مستطيل أبعاده 13 × 4"
+  ],
+  "answers": [
+   "36",
+   "34",
+   "35",
+   "33"
+  ],
+  "correct": 1,
+  "explanation": [
+   "2 × (13 + 4) = 34",
+   "2 × (13 + 4) = 34"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "13/10 + 0.4",
+   "13/10 + 0.4"
+  ],
+  "answers": [
+   "3.7",
+   "2.7",
+   "1.7",
+   "0.7"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(13 + 4) ÷ 10 = 1.7",
+   "(13 + 4) ÷ 10 = 1.7"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "14 × 5",
+   "14 × 5"
+  ],
+  "answers": [
+   "70",
+   "72",
+   "71",
+   "69"
+  ],
+  "correct": 0,
+  "explanation": [
+   "14 × 5 = 70",
+   "14 × 5 = 70"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "70 ÷ 5",
+   "70 ÷ 5"
+  ],
+  "answers": [
+   "16",
+   "13",
+   "15",
+   "14"
+  ],
+  "correct": 3,
+  "explanation": [
+   "14 × 5 = 70",
+   "14 × 5 = 70"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 56",
+   "٢٥٪ من 56"
+  ],
+  "answers": [
+   "16",
+   "13",
+   "15",
+   "14"
+  ],
+  "correct": 3,
+  "explanation": [
+   "56 ÷ 4 = 14",
+   "56 ÷ 4 = 14"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 14 × 5 rectangle",
+   "مساحة مستطيل أبعاده 14 × 5"
+  ],
+  "answers": [
+   "70",
+   "71",
+   "69",
+   "72"
+  ],
+  "correct": 0,
+  "explanation": [
+   "14 × 5 = 70",
+   "14 × 5 = 70"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 14 × 5 rectangle",
+   "محيط مستطيل أبعاده 14 × 5"
+  ],
+  "answers": [
+   "38",
+   "39",
+   "37",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (14 + 5) = 38",
+   "2 × (14 + 5) = 38"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "14/10 + 0.5",
+   "14/10 + 0.5"
+  ],
+  "answers": [
+   "2.9",
+   "3.9",
+   "0.9",
+   "1.9"
+  ],
+  "correct": 3,
+  "explanation": [
+   "(14 + 5) ÷ 10 = 1.9",
+   "(14 + 5) ÷ 10 = 1.9"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "15 × 6",
+   "15 × 6"
+  ],
+  "answers": [
+   "92",
+   "89",
+   "90",
+   "91"
+  ],
+  "correct": 2,
+  "explanation": [
+   "15 × 6 = 90",
+   "15 × 6 = 90"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "90 ÷ 6",
+   "90 ÷ 6"
+  ],
+  "answers": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "correct": 1,
+  "explanation": [
+   "15 × 6 = 90",
+   "15 × 6 = 90"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 60",
+   "٢٥٪ من 60"
+  ],
+  "answers": [
+   "16",
+   "14",
+   "15",
+   "17"
+  ],
+  "correct": 2,
+  "explanation": [
+   "60 ÷ 4 = 15",
+   "60 ÷ 4 = 15"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 15 × 6 rectangle",
+   "مساحة مستطيل أبعاده 15 × 6"
+  ],
+  "answers": [
+   "90",
+   "91",
+   "89",
+   "92"
+  ],
+  "correct": 0,
+  "explanation": [
+   "15 × 6 = 90",
+   "15 × 6 = 90"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 15 × 6 rectangle",
+   "محيط مستطيل أبعاده 15 × 6"
+  ],
+  "answers": [
+   "42",
+   "43",
+   "44",
+   "41"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (15 + 6) = 42",
+   "2 × (15 + 6) = 42"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "15/10 + 0.6",
+   "15/10 + 0.6"
+  ],
+  "answers": [
+   "2.1",
+   "3.1",
+   "4.1",
+   "1.1"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(15 + 6) ÷ 10 = 2.1",
+   "(15 + 6) ÷ 10 = 2.1"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "16 × 7",
+   "16 × 7"
+  ],
+  "answers": [
+   "111",
+   "112",
+   "113",
+   "114"
+  ],
+  "correct": 1,
+  "explanation": [
+   "16 × 7 = 112",
+   "16 × 7 = 112"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "112 ÷ 7",
+   "112 ÷ 7"
+  ],
+  "answers": [
+   "18",
+   "16",
+   "17",
+   "15"
+  ],
+  "correct": 1,
+  "explanation": [
+   "16 × 7 = 112",
+   "16 × 7 = 112"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 64",
+   "٢٥٪ من 64"
+  ],
+  "answers": [
+   "15",
+   "17",
+   "18",
+   "16"
+  ],
+  "correct": 3,
+  "explanation": [
+   "64 ÷ 4 = 16",
+   "64 ÷ 4 = 16"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 16 × 7 rectangle",
+   "مساحة مستطيل أبعاده 16 × 7"
+  ],
+  "answers": [
+   "111",
+   "112",
+   "113",
+   "114"
+  ],
+  "correct": 1,
+  "explanation": [
+   "16 × 7 = 112",
+   "16 × 7 = 112"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 16 × 7 rectangle",
+   "محيط مستطيل أبعاده 16 × 7"
+  ],
+  "answers": [
+   "46",
+   "47",
+   "48",
+   "45"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (16 + 7) = 46",
+   "2 × (16 + 7) = 46"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "16/10 + 0.7",
+   "16/10 + 0.7"
+  ],
+  "answers": [
+   "2.3",
+   "3.3",
+   "1.3",
+   "4.3"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(16 + 7) ÷ 10 = 2.3",
+   "(16 + 7) ÷ 10 = 2.3"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "17 × 8",
+   "17 × 8"
+  ],
+  "answers": [
+   "137",
+   "136",
+   "135",
+   "138"
+  ],
+  "correct": 1,
+  "explanation": [
+   "17 × 8 = 136",
+   "17 × 8 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "136 ÷ 8",
+   "136 ÷ 8"
+  ],
+  "answers": [
+   "17",
+   "19",
+   "18",
+   "16"
+  ],
+  "correct": 0,
+  "explanation": [
+   "17 × 8 = 136",
+   "17 × 8 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 68",
+   "٢٥٪ من 68"
+  ],
+  "answers": [
+   "19",
+   "16",
+   "18",
+   "17"
+  ],
+  "correct": 3,
+  "explanation": [
+   "68 ÷ 4 = 17",
+   "68 ÷ 4 = 17"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 17 × 8 rectangle",
+   "مساحة مستطيل أبعاده 17 × 8"
+  ],
+  "answers": [
+   "135",
+   "137",
+   "136",
+   "138"
+  ],
+  "correct": 2,
+  "explanation": [
+   "17 × 8 = 136",
+   "17 × 8 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 17 × 8 rectangle",
+   "محيط مستطيل أبعاده 17 × 8"
+  ],
+  "answers": [
+   "49",
+   "51",
+   "50",
+   "52"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (17 + 8) = 50",
+   "2 × (17 + 8) = 50"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "17/10 + 0.8",
+   "17/10 + 0.8"
+  ],
+  "answers": [
+   "1.5",
+   "2.5",
+   "3.5",
+   "4.5"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(17 + 8) ÷ 10 = 2.5",
+   "(17 + 8) ÷ 10 = 2.5"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "18 × 9",
+   "18 × 9"
+  ],
+  "answers": [
+   "162",
+   "164",
+   "161",
+   "163"
+  ],
+  "correct": 0,
+  "explanation": [
+   "18 × 9 = 162",
+   "18 × 9 = 162"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "162 ÷ 9",
+   "162 ÷ 9"
+  ],
+  "answers": [
+   "17",
+   "18",
+   "20",
+   "19"
+  ],
+  "correct": 1,
+  "explanation": [
+   "18 × 9 = 162",
+   "18 × 9 = 162"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 72",
+   "٢٥٪ من 72"
+  ],
+  "answers": [
+   "17",
+   "19",
+   "20",
+   "18"
+  ],
+  "correct": 3,
+  "explanation": [
+   "72 ÷ 4 = 18",
+   "72 ÷ 4 = 18"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 18 × 9 rectangle",
+   "مساحة مستطيل أبعاده 18 × 9"
+  ],
+  "answers": [
+   "163",
+   "164",
+   "161",
+   "162"
+  ],
+  "correct": 3,
+  "explanation": [
+   "18 × 9 = 162",
+   "18 × 9 = 162"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 18 × 9 rectangle",
+   "محيط مستطيل أبعاده 18 × 9"
+  ],
+  "answers": [
+   "56",
+   "53",
+   "54",
+   "55"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (18 + 9) = 54",
+   "2 × (18 + 9) = 54"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "18/10 + 0.9",
+   "18/10 + 0.9"
+  ],
+  "answers": [
+   "2.7",
+   "3.7",
+   "4.7",
+   "1.7"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(18 + 9) ÷ 10 = 2.7",
+   "(18 + 9) ÷ 10 = 2.7"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "19 × 3",
+   "19 × 3"
+  ],
+  "answers": [
+   "56",
+   "59",
+   "57",
+   "58"
+  ],
+  "correct": 2,
+  "explanation": [
+   "19 × 3 = 57",
+   "19 × 3 = 57"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "57 ÷ 3",
+   "57 ÷ 3"
+  ],
+  "answers": [
+   "20",
+   "19",
+   "18",
+   "21"
+  ],
+  "correct": 1,
+  "explanation": [
+   "19 × 3 = 57",
+   "19 × 3 = 57"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 76",
+   "٢٥٪ من 76"
+  ],
+  "answers": [
+   "18",
+   "19",
+   "21",
+   "20"
+  ],
+  "correct": 1,
+  "explanation": [
+   "76 ÷ 4 = 19",
+   "76 ÷ 4 = 19"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 19 × 3 rectangle",
+   "مساحة مستطيل أبعاده 19 × 3"
+  ],
+  "answers": [
+   "59",
+   "58",
+   "57",
+   "56"
+  ],
+  "correct": 2,
+  "explanation": [
+   "19 × 3 = 57",
+   "19 × 3 = 57"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 19 × 3 rectangle",
+   "محيط مستطيل أبعاده 19 × 3"
+  ],
+  "answers": [
+   "43",
+   "46",
+   "44",
+   "45"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (19 + 3) = 44",
+   "2 × (19 + 3) = 44"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "19/10 + 0.3",
+   "19/10 + 0.3"
+  ],
+  "answers": [
+   "1.2",
+   "2.2",
+   "3.2",
+   "4.2"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(19 + 3) ÷ 10 = 2.2",
+   "(19 + 3) ÷ 10 = 2.2"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "20 × 4",
+   "20 × 4"
+  ],
+  "answers": [
+   "79",
+   "80",
+   "82",
+   "81"
+  ],
+  "correct": 1,
+  "explanation": [
+   "20 × 4 = 80",
+   "20 × 4 = 80"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "80 ÷ 4",
+   "80 ÷ 4"
+  ],
+  "answers": [
+   "19",
+   "22",
+   "21",
+   "20"
+  ],
+  "correct": 3,
+  "explanation": [
+   "20 × 4 = 80",
+   "20 × 4 = 80"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 80",
+   "٢٥٪ من 80"
+  ],
+  "answers": [
+   "22",
+   "19",
+   "21",
+   "20"
+  ],
+  "correct": 3,
+  "explanation": [
+   "80 ÷ 4 = 20",
+   "80 ÷ 4 = 20"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 20 × 4 rectangle",
+   "مساحة مستطيل أبعاده 20 × 4"
+  ],
+  "answers": [
+   "79",
+   "81",
+   "82",
+   "80"
+  ],
+  "correct": 3,
+  "explanation": [
+   "20 × 4 = 80",
+   "20 × 4 = 80"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 20 × 4 rectangle",
+   "محيط مستطيل أبعاده 20 × 4"
+  ],
+  "answers": [
+   "48",
+   "49",
+   "50",
+   "47"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (20 + 4) = 48",
+   "2 × (20 + 4) = 48"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "20/10 + 0.4",
+   "20/10 + 0.4"
+  ],
+  "answers": [
+   "1.4",
+   "2.4",
+   "3.4",
+   "4.4"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(20 + 4) ÷ 10 = 2.4",
+   "(20 + 4) ÷ 10 = 2.4"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "21 × 5",
+   "21 × 5"
+  ],
+  "answers": [
+   "104",
+   "105",
+   "106",
+   "107"
+  ],
+  "correct": 1,
+  "explanation": [
+   "21 × 5 = 105",
+   "21 × 5 = 105"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "105 ÷ 5",
+   "105 ÷ 5"
+  ],
+  "answers": [
+   "23",
+   "21",
+   "20",
+   "22"
+  ],
+  "correct": 1,
+  "explanation": [
+   "21 × 5 = 105",
+   "21 × 5 = 105"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 84",
+   "٢٥٪ من 84"
+  ],
+  "answers": [
+   "21",
+   "22",
+   "20",
+   "23"
+  ],
+  "correct": 0,
+  "explanation": [
+   "84 ÷ 4 = 21",
+   "84 ÷ 4 = 21"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 21 × 5 rectangle",
+   "مساحة مستطيل أبعاده 21 × 5"
+  ],
+  "answers": [
+   "106",
+   "105",
+   "104",
+   "107"
+  ],
+  "correct": 1,
+  "explanation": [
+   "21 × 5 = 105",
+   "21 × 5 = 105"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 21 × 5 rectangle",
+   "محيط مستطيل أبعاده 21 × 5"
+  ],
+  "answers": [
+   "54",
+   "53",
+   "51",
+   "52"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (21 + 5) = 52",
+   "2 × (21 + 5) = 52"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "21/10 + 0.5",
+   "21/10 + 0.5"
+  ],
+  "answers": [
+   "3.6",
+   "1.6",
+   "4.6",
+   "2.6"
+  ],
+  "correct": 3,
+  "explanation": [
+   "(21 + 5) ÷ 10 = 2.6",
+   "(21 + 5) ÷ 10 = 2.6"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "22 × 6",
+   "22 × 6"
+  ],
+  "answers": [
+   "133",
+   "134",
+   "131",
+   "132"
+  ],
+  "correct": 3,
+  "explanation": [
+   "22 × 6 = 132",
+   "22 × 6 = 132"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "132 ÷ 6",
+   "132 ÷ 6"
+  ],
+  "answers": [
+   "23",
+   "22",
+   "21",
+   "24"
+  ],
+  "correct": 1,
+  "explanation": [
+   "22 × 6 = 132",
+   "22 × 6 = 132"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 88",
+   "٢٥٪ من 88"
+  ],
+  "answers": [
+   "23",
+   "22",
+   "21",
+   "24"
+  ],
+  "correct": 1,
+  "explanation": [
+   "88 ÷ 4 = 22",
+   "88 ÷ 4 = 22"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 22 × 6 rectangle",
+   "مساحة مستطيل أبعاده 22 × 6"
+  ],
+  "answers": [
+   "134",
+   "132",
+   "131",
+   "133"
+  ],
+  "correct": 1,
+  "explanation": [
+   "22 × 6 = 132",
+   "22 × 6 = 132"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 22 × 6 rectangle",
+   "محيط مستطيل أبعاده 22 × 6"
+  ],
+  "answers": [
+   "58",
+   "55",
+   "56",
+   "57"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (22 + 6) = 56",
+   "2 × (22 + 6) = 56"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "22/10 + 0.6",
+   "22/10 + 0.6"
+  ],
+  "answers": [
+   "2.8",
+   "1.8",
+   "3.8",
+   "4.8"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(22 + 6) ÷ 10 = 2.8",
+   "(22 + 6) ÷ 10 = 2.8"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "23 × 7",
+   "23 × 7"
+  ],
+  "answers": [
+   "160",
+   "162",
+   "161",
+   "163"
+  ],
+  "correct": 2,
+  "explanation": [
+   "23 × 7 = 161",
+   "23 × 7 = 161"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "161 ÷ 7",
+   "161 ÷ 7"
+  ],
+  "answers": [
+   "25",
+   "24",
+   "23",
+   "22"
+  ],
+  "correct": 2,
+  "explanation": [
+   "23 × 7 = 161",
+   "23 × 7 = 161"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 92",
+   "٢٥٪ من 92"
+  ],
+  "answers": [
+   "23",
+   "22",
+   "25",
+   "24"
+  ],
+  "correct": 0,
+  "explanation": [
+   "92 ÷ 4 = 23",
+   "92 ÷ 4 = 23"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 23 × 7 rectangle",
+   "مساحة مستطيل أبعاده 23 × 7"
+  ],
+  "answers": [
+   "161",
+   "160",
+   "162",
+   "163"
+  ],
+  "correct": 0,
+  "explanation": [
+   "23 × 7 = 161",
+   "23 × 7 = 161"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 23 × 7 rectangle",
+   "محيط مستطيل أبعاده 23 × 7"
+  ],
+  "answers": [
+   "59",
+   "61",
+   "60",
+   "62"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (23 + 7) = 60",
+   "2 × (23 + 7) = 60"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "23/10 + 0.7",
+   "23/10 + 0.7"
+  ],
+  "answers": [
+   "2.0",
+   "3.0",
+   "4.0",
+   "5.0"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(23 + 7) ÷ 10 = 3.0",
+   "(23 + 7) ÷ 10 = 3.0"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "24 × 8",
+   "24 × 8"
+  ],
+  "answers": [
+   "193",
+   "194",
+   "192",
+   "191"
+  ],
+  "correct": 2,
+  "explanation": [
+   "24 × 8 = 192",
+   "24 × 8 = 192"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "192 ÷ 8",
+   "192 ÷ 8"
+  ],
+  "answers": [
+   "26",
+   "23",
+   "24",
+   "25"
+  ],
+  "correct": 2,
+  "explanation": [
+   "24 × 8 = 192",
+   "24 × 8 = 192"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 96",
+   "٢٥٪ من 96"
+  ],
+  "answers": [
+   "24",
+   "25",
+   "23",
+   "26"
+  ],
+  "correct": 0,
+  "explanation": [
+   "96 ÷ 4 = 24",
+   "96 ÷ 4 = 24"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 24 × 8 rectangle",
+   "مساحة مستطيل أبعاده 24 × 8"
+  ],
+  "answers": [
+   "193",
+   "192",
+   "191",
+   "194"
+  ],
+  "correct": 1,
+  "explanation": [
+   "24 × 8 = 192",
+   "24 × 8 = 192"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 24 × 8 rectangle",
+   "محيط مستطيل أبعاده 24 × 8"
+  ],
+  "answers": [
+   "63",
+   "66",
+   "65",
+   "64"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (24 + 8) = 64",
+   "2 × (24 + 8) = 64"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "24/10 + 0.8",
+   "24/10 + 0.8"
+  ],
+  "answers": [
+   "4.2",
+   "3.2",
+   "5.2",
+   "2.2"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(24 + 8) ÷ 10 = 3.2",
+   "(24 + 8) ÷ 10 = 3.2"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25 × 9",
+   "25 × 9"
+  ],
+  "answers": [
+   "227",
+   "226",
+   "224",
+   "225"
+  ],
+  "correct": 3,
+  "explanation": [
+   "25 × 9 = 225",
+   "25 × 9 = 225"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "225 ÷ 9",
+   "225 ÷ 9"
+  ],
+  "answers": [
+   "25",
+   "27",
+   "24",
+   "26"
+  ],
+  "correct": 0,
+  "explanation": [
+   "25 × 9 = 225",
+   "25 × 9 = 225"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 100",
+   "٢٥٪ من 100"
+  ],
+  "answers": [
+   "26",
+   "25",
+   "27",
+   "24"
+  ],
+  "correct": 1,
+  "explanation": [
+   "100 ÷ 4 = 25",
+   "100 ÷ 4 = 25"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 25 × 9 rectangle",
+   "مساحة مستطيل أبعاده 25 × 9"
+  ],
+  "answers": [
+   "224",
+   "227",
+   "226",
+   "225"
+  ],
+  "correct": 3,
+  "explanation": [
+   "25 × 9 = 225",
+   "25 × 9 = 225"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 25 × 9 rectangle",
+   "محيط مستطيل أبعاده 25 × 9"
+  ],
+  "answers": [
+   "69",
+   "67",
+   "68",
+   "70"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (25 + 9) = 68",
+   "2 × (25 + 9) = 68"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25/10 + 0.9",
+   "25/10 + 0.9"
+  ],
+  "answers": [
+   "2.4",
+   "5.4",
+   "4.4",
+   "3.4"
+  ],
+  "correct": 3,
+  "explanation": [
+   "(25 + 9) ÷ 10 = 3.4",
+   "(25 + 9) ÷ 10 = 3.4"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "26 × 3",
+   "26 × 3"
+  ],
+  "answers": [
+   "80",
+   "79",
+   "77",
+   "78"
+  ],
+  "correct": 3,
+  "explanation": [
+   "26 × 3 = 78",
+   "26 × 3 = 78"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "78 ÷ 3",
+   "78 ÷ 3"
+  ],
+  "answers": [
+   "27",
+   "26",
+   "28",
+   "25"
+  ],
+  "correct": 1,
+  "explanation": [
+   "26 × 3 = 78",
+   "26 × 3 = 78"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 104",
+   "٢٥٪ من 104"
+  ],
+  "answers": [
+   "28",
+   "26",
+   "27",
+   "25"
+  ],
+  "correct": 1,
+  "explanation": [
+   "104 ÷ 4 = 26",
+   "104 ÷ 4 = 26"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 26 × 3 rectangle",
+   "مساحة مستطيل أبعاده 26 × 3"
+  ],
+  "answers": [
+   "80",
+   "78",
+   "79",
+   "77"
+  ],
+  "correct": 1,
+  "explanation": [
+   "26 × 3 = 78",
+   "26 × 3 = 78"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 26 × 3 rectangle",
+   "محيط مستطيل أبعاده 26 × 3"
+  ],
+  "answers": [
+   "60",
+   "57",
+   "59",
+   "58"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (26 + 3) = 58",
+   "2 × (26 + 3) = 58"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "26/10 + 0.3",
+   "26/10 + 0.3"
+  ],
+  "answers": [
+   "3.9",
+   "1.9",
+   "2.9",
+   "4.9"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(26 + 3) ÷ 10 = 2.9",
+   "(26 + 3) ÷ 10 = 2.9"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "27 × 4",
+   "27 × 4"
+  ],
+  "answers": [
+   "109",
+   "107",
+   "110",
+   "108"
+  ],
+  "correct": 3,
+  "explanation": [
+   "27 × 4 = 108",
+   "27 × 4 = 108"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "108 ÷ 4",
+   "108 ÷ 4"
+  ],
+  "answers": [
+   "28",
+   "29",
+   "27",
+   "26"
+  ],
+  "correct": 2,
+  "explanation": [
+   "27 × 4 = 108",
+   "27 × 4 = 108"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 108",
+   "٢٥٪ من 108"
+  ],
+  "answers": [
+   "27",
+   "29",
+   "28",
+   "26"
+  ],
+  "correct": 0,
+  "explanation": [
+   "108 ÷ 4 = 27",
+   "108 ÷ 4 = 27"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 27 × 4 rectangle",
+   "مساحة مستطيل أبعاده 27 × 4"
+  ],
+  "answers": [
+   "110",
+   "107",
+   "109",
+   "108"
+  ],
+  "correct": 3,
+  "explanation": [
+   "27 × 4 = 108",
+   "27 × 4 = 108"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 27 × 4 rectangle",
+   "محيط مستطيل أبعاده 27 × 4"
+  ],
+  "answers": [
+   "62",
+   "64",
+   "61",
+   "63"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (27 + 4) = 62",
+   "2 × (27 + 4) = 62"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "27/10 + 0.4",
+   "27/10 + 0.4"
+  ],
+  "answers": [
+   "4.1",
+   "3.1",
+   "2.1",
+   "5.1"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(27 + 4) ÷ 10 = 3.1",
+   "(27 + 4) ÷ 10 = 3.1"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "28 × 5",
+   "28 × 5"
+  ],
+  "answers": [
+   "140",
+   "141",
+   "142",
+   "139"
+  ],
+  "correct": 0,
+  "explanation": [
+   "28 × 5 = 140",
+   "28 × 5 = 140"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "140 ÷ 5",
+   "140 ÷ 5"
+  ],
+  "answers": [
+   "28",
+   "27",
+   "29",
+   "30"
+  ],
+  "correct": 0,
+  "explanation": [
+   "28 × 5 = 140",
+   "28 × 5 = 140"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 112",
+   "٢٥٪ من 112"
+  ],
+  "answers": [
+   "30",
+   "29",
+   "27",
+   "28"
+  ],
+  "correct": 3,
+  "explanation": [
+   "112 ÷ 4 = 28",
+   "112 ÷ 4 = 28"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 28 × 5 rectangle",
+   "مساحة مستطيل أبعاده 28 × 5"
+  ],
+  "answers": [
+   "142",
+   "139",
+   "141",
+   "140"
+  ],
+  "correct": 3,
+  "explanation": [
+   "28 × 5 = 140",
+   "28 × 5 = 140"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 28 × 5 rectangle",
+   "محيط مستطيل أبعاده 28 × 5"
+  ],
+  "answers": [
+   "67",
+   "66",
+   "68",
+   "65"
+  ],
+  "correct": 1,
+  "explanation": [
+   "2 × (28 + 5) = 66",
+   "2 × (28 + 5) = 66"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "28/10 + 0.5",
+   "28/10 + 0.5"
+  ],
+  "answers": [
+   "3.3",
+   "5.3",
+   "4.3",
+   "2.3"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(28 + 5) ÷ 10 = 3.3",
+   "(28 + 5) ÷ 10 = 3.3"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "29 × 6",
+   "29 × 6"
+  ],
+  "answers": [
+   "176",
+   "175",
+   "173",
+   "174"
+  ],
+  "correct": 3,
+  "explanation": [
+   "29 × 6 = 174",
+   "29 × 6 = 174"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "174 ÷ 6",
+   "174 ÷ 6"
+  ],
+  "answers": [
+   "31",
+   "29",
+   "28",
+   "30"
+  ],
+  "correct": 1,
+  "explanation": [
+   "29 × 6 = 174",
+   "29 × 6 = 174"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 116",
+   "٢٥٪ من 116"
+  ],
+  "answers": [
+   "30",
+   "28",
+   "31",
+   "29"
+  ],
+  "correct": 3,
+  "explanation": [
+   "116 ÷ 4 = 29",
+   "116 ÷ 4 = 29"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 29 × 6 rectangle",
+   "مساحة مستطيل أبعاده 29 × 6"
+  ],
+  "answers": [
+   "175",
+   "173",
+   "176",
+   "174"
+  ],
+  "correct": 3,
+  "explanation": [
+   "29 × 6 = 174",
+   "29 × 6 = 174"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 29 × 6 rectangle",
+   "محيط مستطيل أبعاده 29 × 6"
+  ],
+  "answers": [
+   "70",
+   "71",
+   "72",
+   "69"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (29 + 6) = 70",
+   "2 × (29 + 6) = 70"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "29/10 + 0.6",
+   "29/10 + 0.6"
+  ],
+  "answers": [
+   "2.5",
+   "5.5",
+   "4.5",
+   "3.5"
+  ],
+  "correct": 3,
+  "explanation": [
+   "(29 + 6) ÷ 10 = 3.5",
+   "(29 + 6) ÷ 10 = 3.5"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "30 × 7",
+   "30 × 7"
+  ],
+  "answers": [
+   "210",
+   "212",
+   "211",
+   "209"
+  ],
+  "correct": 0,
+  "explanation": [
+   "30 × 7 = 210",
+   "30 × 7 = 210"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "210 ÷ 7",
+   "210 ÷ 7"
+  ],
+  "answers": [
+   "29",
+   "31",
+   "30",
+   "32"
+  ],
+  "correct": 2,
+  "explanation": [
+   "30 × 7 = 210",
+   "30 × 7 = 210"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 120",
+   "٢٥٪ من 120"
+  ],
+  "answers": [
+   "32",
+   "29",
+   "30",
+   "31"
+  ],
+  "correct": 2,
+  "explanation": [
+   "120 ÷ 4 = 30",
+   "120 ÷ 4 = 30"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 30 × 7 rectangle",
+   "مساحة مستطيل أبعاده 30 × 7"
+  ],
+  "answers": [
+   "212",
+   "211",
+   "209",
+   "210"
+  ],
+  "correct": 3,
+  "explanation": [
+   "30 × 7 = 210",
+   "30 × 7 = 210"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 30 × 7 rectangle",
+   "محيط مستطيل أبعاده 30 × 7"
+  ],
+  "answers": [
+   "75",
+   "76",
+   "74",
+   "73"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (30 + 7) = 74",
+   "2 × (30 + 7) = 74"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "30/10 + 0.7",
+   "30/10 + 0.7"
+  ],
+  "answers": [
+   "2.7",
+   "4.7",
+   "5.7",
+   "3.7"
+  ],
+  "correct": 3,
+  "explanation": [
+   "(30 + 7) ÷ 10 = 3.7",
+   "(30 + 7) ÷ 10 = 3.7"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "31 × 8",
+   "31 × 8"
+  ],
+  "answers": [
+   "248",
+   "247",
+   "249",
+   "250"
+  ],
+  "correct": 0,
+  "explanation": [
+   "31 × 8 = 248",
+   "31 × 8 = 248"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "248 ÷ 8",
+   "248 ÷ 8"
+  ],
+  "answers": [
+   "32",
+   "33",
+   "31",
+   "30"
+  ],
+  "correct": 2,
+  "explanation": [
+   "31 × 8 = 248",
+   "31 × 8 = 248"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 124",
+   "٢٥٪ من 124"
+  ],
+  "answers": [
+   "33",
+   "31",
+   "30",
+   "32"
+  ],
+  "correct": 1,
+  "explanation": [
+   "124 ÷ 4 = 31",
+   "124 ÷ 4 = 31"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 31 × 8 rectangle",
+   "مساحة مستطيل أبعاده 31 × 8"
+  ],
+  "answers": [
+   "248",
+   "250",
+   "249",
+   "247"
+  ],
+  "correct": 0,
+  "explanation": [
+   "31 × 8 = 248",
+   "31 × 8 = 248"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 31 × 8 rectangle",
+   "محيط مستطيل أبعاده 31 × 8"
+  ],
+  "answers": [
+   "79",
+   "80",
+   "77",
+   "78"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (31 + 8) = 78",
+   "2 × (31 + 8) = 78"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "31/10 + 0.8",
+   "31/10 + 0.8"
+  ],
+  "answers": [
+   "2.9",
+   "3.9",
+   "5.9",
+   "4.9"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(31 + 8) ÷ 10 = 3.9",
+   "(31 + 8) ÷ 10 = 3.9"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "32 × 9",
+   "32 × 9"
+  ],
+  "answers": [
+   "290",
+   "288",
+   "287",
+   "289"
+  ],
+  "correct": 1,
+  "explanation": [
+   "32 × 9 = 288",
+   "32 × 9 = 288"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "288 ÷ 9",
+   "288 ÷ 9"
+  ],
+  "answers": [
+   "32",
+   "33",
+   "31",
+   "34"
+  ],
+  "correct": 0,
+  "explanation": [
+   "32 × 9 = 288",
+   "32 × 9 = 288"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 128",
+   "٢٥٪ من 128"
+  ],
+  "answers": [
+   "32",
+   "34",
+   "31",
+   "33"
+  ],
+  "correct": 0,
+  "explanation": [
+   "128 ÷ 4 = 32",
+   "128 ÷ 4 = 32"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 32 × 9 rectangle",
+   "مساحة مستطيل أبعاده 32 × 9"
+  ],
+  "answers": [
+   "290",
+   "289",
+   "288",
+   "287"
+  ],
+  "correct": 2,
+  "explanation": [
+   "32 × 9 = 288",
+   "32 × 9 = 288"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 32 × 9 rectangle",
+   "محيط مستطيل أبعاده 32 × 9"
+  ],
+  "answers": [
+   "82",
+   "84",
+   "83",
+   "81"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (32 + 9) = 82",
+   "2 × (32 + 9) = 82"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "32/10 + 0.9",
+   "32/10 + 0.9"
+  ],
+  "answers": [
+   "4.1",
+   "5.1",
+   "3.1",
+   "6.1"
+  ],
+  "correct": 0,
+  "explanation": [
+   "(32 + 9) ÷ 10 = 4.1",
+   "(32 + 9) ÷ 10 = 4.1"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "33 × 3",
+   "33 × 3"
+  ],
+  "answers": [
+   "98",
+   "101",
+   "99",
+   "100"
+  ],
+  "correct": 2,
+  "explanation": [
+   "33 × 3 = 99",
+   "33 × 3 = 99"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "99 ÷ 3",
+   "99 ÷ 3"
+  ],
+  "answers": [
+   "32",
+   "33",
+   "35",
+   "34"
+  ],
+  "correct": 1,
+  "explanation": [
+   "33 × 3 = 99",
+   "33 × 3 = 99"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 132",
+   "٢٥٪ من 132"
+  ],
+  "answers": [
+   "33",
+   "34",
+   "35",
+   "32"
+  ],
+  "correct": 0,
+  "explanation": [
+   "132 ÷ 4 = 33",
+   "132 ÷ 4 = 33"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 33 × 3 rectangle",
+   "مساحة مستطيل أبعاده 33 × 3"
+  ],
+  "answers": [
+   "100",
+   "101",
+   "98",
+   "99"
+  ],
+  "correct": 3,
+  "explanation": [
+   "33 × 3 = 99",
+   "33 × 3 = 99"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 33 × 3 rectangle",
+   "محيط مستطيل أبعاده 33 × 3"
+  ],
+  "answers": [
+   "74",
+   "71",
+   "73",
+   "72"
+  ],
+  "correct": 3,
+  "explanation": [
+   "2 × (33 + 3) = 72",
+   "2 × (33 + 3) = 72"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "33/10 + 0.3",
+   "33/10 + 0.3"
+  ],
+  "answers": [
+   "4.6",
+   "5.6",
+   "3.6",
+   "2.6"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(33 + 3) ÷ 10 = 3.6",
+   "(33 + 3) ÷ 10 = 3.6"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "34 × 4",
+   "34 × 4"
+  ],
+  "answers": [
+   "137",
+   "138",
+   "135",
+   "136"
+  ],
+  "correct": 3,
+  "explanation": [
+   "34 × 4 = 136",
+   "34 × 4 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "136 ÷ 4",
+   "136 ÷ 4"
+  ],
+  "answers": [
+   "35",
+   "34",
+   "36",
+   "33"
+  ],
+  "correct": 1,
+  "explanation": [
+   "34 × 4 = 136",
+   "34 × 4 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 136",
+   "٢٥٪ من 136"
+  ],
+  "answers": [
+   "33",
+   "34",
+   "35",
+   "36"
+  ],
+  "correct": 1,
+  "explanation": [
+   "136 ÷ 4 = 34",
+   "136 ÷ 4 = 34"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 34 × 4 rectangle",
+   "مساحة مستطيل أبعاده 34 × 4"
+  ],
+  "answers": [
+   "137",
+   "135",
+   "138",
+   "136"
+  ],
+  "correct": 3,
+  "explanation": [
+   "34 × 4 = 136",
+   "34 × 4 = 136"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 34 × 4 rectangle",
+   "محيط مستطيل أبعاده 34 × 4"
+  ],
+  "answers": [
+   "76",
+   "75",
+   "77",
+   "78"
+  ],
+  "correct": 0,
+  "explanation": [
+   "2 × (34 + 4) = 76",
+   "2 × (34 + 4) = 76"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "34/10 + 0.4",
+   "34/10 + 0.4"
+  ],
+  "answers": [
+   "4.8",
+   "5.8",
+   "3.8",
+   "2.8"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(34 + 4) ÷ 10 = 3.8",
+   "(34 + 4) ÷ 10 = 3.8"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "35 × 5",
+   "35 × 5"
+  ],
+  "answers": [
+   "175",
+   "174",
+   "177",
+   "176"
+  ],
+  "correct": 0,
+  "explanation": [
+   "35 × 5 = 175",
+   "35 × 5 = 175"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "175 ÷ 5",
+   "175 ÷ 5"
+  ],
+  "answers": [
+   "37",
+   "35",
+   "36",
+   "34"
+  ],
+  "correct": 1,
+  "explanation": [
+   "35 × 5 = 175",
+   "35 × 5 = 175"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 140",
+   "٢٥٪ من 140"
+  ],
+  "answers": [
+   "36",
+   "34",
+   "35",
+   "37"
+  ],
+  "correct": 2,
+  "explanation": [
+   "140 ÷ 4 = 35",
+   "140 ÷ 4 = 35"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 35 × 5 rectangle",
+   "مساحة مستطيل أبعاده 35 × 5"
+  ],
+  "answers": [
+   "175",
+   "174",
+   "176",
+   "177"
+  ],
+  "correct": 0,
+  "explanation": [
+   "35 × 5 = 175",
+   "35 × 5 = 175"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 35 × 5 rectangle",
+   "محيط مستطيل أبعاده 35 × 5"
+  ],
+  "answers": [
+   "82",
+   "80",
+   "79",
+   "81"
+  ],
+  "correct": 1,
+  "explanation": [
+   "2 × (35 + 5) = 80",
+   "2 × (35 + 5) = 80"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "35/10 + 0.5",
+   "35/10 + 0.5"
+  ],
+  "answers": [
+   "3.0",
+   "4.0",
+   "6.0",
+   "5.0"
+  ],
+  "correct": 1,
+  "explanation": [
+   "(35 + 5) ÷ 10 = 4.0",
+   "(35 + 5) ÷ 10 = 4.0"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "36 × 6",
+   "36 × 6"
+  ],
+  "answers": [
+   "218",
+   "215",
+   "216",
+   "217"
+  ],
+  "correct": 2,
+  "explanation": [
+   "36 × 6 = 216",
+   "36 × 6 = 216"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "216 ÷ 6",
+   "216 ÷ 6"
+  ],
+  "answers": [
+   "35",
+   "38",
+   "37",
+   "36"
+  ],
+  "correct": 3,
+  "explanation": [
+   "36 × 6 = 216",
+   "36 × 6 = 216"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "25% of 144",
+   "٢٥٪ من 144"
+  ],
+  "answers": [
+   "38",
+   "36",
+   "37",
+   "35"
+  ],
+  "correct": 1,
+  "explanation": [
+   "144 ÷ 4 = 36",
+   "144 ÷ 4 = 36"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Area of a 36 × 6 rectangle",
+   "مساحة مستطيل أبعاده 36 × 6"
+  ],
+  "answers": [
+   "218",
+   "216",
+   "215",
+   "217"
+  ],
+  "correct": 1,
+  "explanation": [
+   "36 × 6 = 216",
+   "36 × 6 = 216"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "Perimeter of a 36 × 6 rectangle",
+   "محيط مستطيل أبعاده 36 × 6"
+  ],
+  "answers": [
+   "83",
+   "86",
+   "84",
+   "85"
+  ],
+  "correct": 2,
+  "explanation": [
+   "2 × (36 + 6) = 84",
+   "2 × (36 + 6) = 84"
+  ]
+ },
+ {
+  "subject": "math",
+  "question": [
+   "36/10 + 0.6",
+   "36/10 + 0.6"
+  ],
+  "answers": [
+   "5.2",
+   "3.2",
+   "4.2",
+   "6.2"
+  ],
+  "correct": 2,
+  "explanation": [
+   "(36 + 6) ÷ 10 = 4.2",
+   "(36 + 6) ÷ 10 = 4.2"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — gold?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ذهب؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Solid/صلب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "gold → Solid",
+   "ذهب ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — iron?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — حديد؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "iron → Solid",
+   "حديد ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — salt?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ملح؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Solid/صلب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "salt → Solid",
+   "ملح ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — copper?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — نحاس؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Gas/غاز"
+  ],
+  "correct": 0,
+  "explanation": [
+   "copper → Solid",
+   "نحاس ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — quartz?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — كوارتز؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "quartz → Solid",
+   "كوارتز ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — sugar?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — سكر؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "sugar → Solid",
+   "سكر ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — aluminium?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ألمنيوم؟"
+  ],
+  "answers": [
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Solid/صلب",
+   "Gas/غاز"
+  ],
+  "correct": 2,
+  "explanation": [
+   "aluminium → Solid",
+   "ألمنيوم ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — silver?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — فضة؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "silver → Solid",
+   "فضة ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — diamond?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ألماس؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما"
+  ],
+  "correct": 2,
+  "explanation": [
+   "diamond → Solid",
+   "ألماس ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — lead?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — رصاص؟"
+  ],
+  "answers": [
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Liquid/سائل",
+   "Solid/صلب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "lead → Solid",
+   "رصاص ← صلب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — water?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ماء؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Solid/صلب"
+  ],
+  "correct": 2,
+  "explanation": [
+   "water → Liquid",
+   "ماء ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — olive oil?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — زيت الزيتون؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Liquid/سائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "olive oil → Liquid",
+   "زيت الزيتون ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — milk?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — حليب؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Solid/صلب"
+  ],
+  "correct": 0,
+  "explanation": [
+   "milk → Liquid",
+   "حليب ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — mercury?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — زئبق؟"
+  ],
+  "answers": [
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Solid/صلب",
+   "Liquid/سائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "mercury → Liquid",
+   "زئبق ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — vinegar?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — خل؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما"
+  ],
+  "correct": 0,
+  "explanation": [
+   "vinegar → Liquid",
+   "خل ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — honey?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — عسل؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "honey → Liquid",
+   "عسل ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — sunflower oil?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — زيت دوار الشمس؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما"
+  ],
+  "correct": 0,
+  "explanation": [
+   "sunflower oil → Liquid",
+   "زيت دوار الشمس ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — orange juice?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — عصير البرتقال؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Plasma/بلازما"
+  ],
+  "correct": 1,
+  "explanation": [
+   "orange juice → Liquid",
+   "عصير البرتقال ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — ethanol?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — إيثانول؟"
+  ],
+  "answers": [
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب"
+  ],
+  "correct": 1,
+  "explanation": [
+   "ethanol → Liquid",
+   "إيثانول ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — liquid soap?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — صابون سائل؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Solid/صلب",
+   "Liquid/سائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "liquid soap → Liquid",
+   "صابون سائل ← سائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — oxygen?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — أكسجين؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Gas/غاز"
+  ],
+  "correct": 3,
+  "explanation": [
+   "oxygen → Gas",
+   "أكسجين ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — neon?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — نيون؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "neon → Gas",
+   "نيون ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — argon?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — أرغون؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Solid/صلب"
+  ],
+  "correct": 0,
+  "explanation": [
+   "argon → Gas",
+   "أرغون ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — carbon dioxide?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ثاني أكسيد الكربون؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Plasma/بلازما",
+   "Gas/غاز",
+   "Solid/صلب"
+  ],
+  "correct": 2,
+  "explanation": [
+   "carbon dioxide → Gas",
+   "ثاني أكسيد الكربون ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — nitrogen?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — نيتروجين؟"
+  ],
+  "answers": [
+   "Plasma/بلازما",
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب"
+  ],
+  "correct": 2,
+  "explanation": [
+   "nitrogen → Gas",
+   "نيتروجين ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — helium?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — هيليوم؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "helium → Gas",
+   "هيليوم ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — hydrogen?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — هيدروجين؟"
+  ],
+  "answers": [
+   "Liquid/سائل",
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما"
+  ],
+  "correct": 1,
+  "explanation": [
+   "hydrogen → Gas",
+   "هيدروجين ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — methane?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — ميثان؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Plasma/بلازما",
+   "Solid/صلب",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "methane → Gas",
+   "ميثان ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — krypton?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — كريبتون؟"
+  ],
+  "answers": [
+   "Gas/غاز",
+   "Solid/صلب",
+   "Plasma/بلازما",
+   "Liquid/سائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "krypton → Gas",
+   "كريبتون ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "State at 25°C and normal pressure — xenon?",
+   "حالة المادة عند ٢٥ درجة مئوية والضغط العادي — زينون؟"
+  ],
+  "answers": [
+   "Solid/صلب",
+   "Liquid/سائل",
+   "Plasma/بلازما",
+   "Gas/غاز"
+  ],
+  "correct": 3,
+  "explanation": [
+   "xenon → Gas",
+   "زينون ← غاز"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — stomach?",
+   "أي جهاز في الجسم — المعدة؟"
+  ],
+  "answers": [
+   "Nervous/العصبي",
+   "Digestive/الهضمي",
+   "Skeletal/الهيكلي",
+   "Circulatory/الدوري"
+  ],
+  "correct": 1,
+  "explanation": [
+   "stomach → Digestive",
+   "المعدة ← الهضمي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — esophagus?",
+   "أي جهاز في الجسم — المريء؟"
+  ],
+  "answers": [
+   "Digestive/الهضمي",
+   "Respiratory/التنفسي",
+   "Nervous/العصبي",
+   "Skeletal/الهيكلي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "esophagus → Digestive",
+   "المريء ← الهضمي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — small intestine?",
+   "أي جهاز في الجسم — الأمعاء الدقيقة؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Digestive/الهضمي",
+   "Circulatory/الدوري",
+   "Urinary/البولي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "small intestine → Digestive",
+   "الأمعاء الدقيقة ← الهضمي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — large intestine?",
+   "أي جهاز في الجسم — الأمعاء الغليظة؟"
+  ],
+  "answers": [
+   "Nervous/العصبي",
+   "Respiratory/التنفسي",
+   "Circulatory/الدوري",
+   "Digestive/الهضمي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "large intestine → Digestive",
+   "الأمعاء الغليظة ← الهضمي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — salivary glands?",
+   "أي جهاز في الجسم — الغدد اللعابية؟"
+  ],
+  "answers": [
+   "Skeletal/الهيكلي",
+   "Circulatory/الدوري",
+   "Digestive/الهضمي",
+   "Urinary/البولي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "salivary glands → Digestive",
+   "الغدد اللعابية ← الهضمي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — lungs?",
+   "أي جهاز في الجسم — الرئتان؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Urinary/البولي",
+   "Nervous/العصبي",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "lungs → Respiratory",
+   "الرئتان ← التنفسي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — trachea?",
+   "أي جهاز في الجسم — القصبة الهوائية؟"
+  ],
+  "answers": [
+   "Urinary/البولي",
+   "Nervous/العصبي",
+   "Skeletal/الهيكلي",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "trachea → Respiratory",
+   "القصبة الهوائية ← التنفسي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — bronchi?",
+   "أي جهاز في الجسم — الشعب الهوائية؟"
+  ],
+  "answers": [
+   "Skeletal/الهيكلي",
+   "Nervous/العصبي",
+   "Urinary/البولي",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "bronchi → Respiratory",
+   "الشعب الهوائية ← التنفسي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — alveoli?",
+   "أي جهاز في الجسم — الحويصلات الهوائية؟"
+  ],
+  "answers": [
+   "Nervous/العصبي",
+   "Digestive/الهضمي",
+   "Circulatory/الدوري",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "alveoli → Respiratory",
+   "الحويصلات الهوائية ← التنفسي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — larynx?",
+   "أي جهاز في الجسم — الحنجرة؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Respiratory/التنفسي",
+   "Digestive/الهضمي",
+   "Urinary/البولي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "larynx → Respiratory",
+   "الحنجرة ← التنفسي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — heart?",
+   "أي جهاز في الجسم — القلب؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Respiratory/التنفسي",
+   "Urinary/البولي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "heart → Circulatory",
+   "القلب ← الدوري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — arteries?",
+   "أي جهاز في الجسم — الشرايين؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Digestive/الهضمي",
+   "Urinary/البولي",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "arteries → Circulatory",
+   "الشرايين ← الدوري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — veins?",
+   "أي جهاز في الجسم — الأوردة؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Respiratory/التنفسي",
+   "Nervous/العصبي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "veins → Circulatory",
+   "الأوردة ← الدوري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — blood capillaries?",
+   "أي جهاز في الجسم — الشعيرات الدموية؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Nervous/العصبي",
+   "Urinary/البولي",
+   "Skeletal/الهيكلي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "blood capillaries → Circulatory",
+   "الشعيرات الدموية ← الدوري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — aorta?",
+   "أي جهاز في الجسم — الشريان الأبهر؟"
+  ],
+  "answers": [
+   "Digestive/الهضمي",
+   "Circulatory/الدوري",
+   "Skeletal/الهيكلي",
+   "Urinary/البولي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "aorta → Circulatory",
+   "الشريان الأبهر ← الدوري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — brain?",
+   "أي جهاز في الجسم — الدماغ؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Urinary/البولي",
+   "Nervous/العصبي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "brain → Nervous",
+   "الدماغ ← العصبي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — spinal cord?",
+   "أي جهاز في الجسم — الحبل الشوكي؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Skeletal/الهيكلي",
+   "Nervous/العصبي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "spinal cord → Nervous",
+   "الحبل الشوكي ← العصبي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — neurons?",
+   "أي جهاز في الجسم — الخلايا العصبية؟"
+  ],
+  "answers": [
+   "Skeletal/الهيكلي",
+   "Nervous/العصبي",
+   "Circulatory/الدوري",
+   "Urinary/البولي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "neurons → Nervous",
+   "الخلايا العصبية ← العصبي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — cerebellum?",
+   "أي جهاز في الجسم — المخيخ؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Nervous/العصبي",
+   "Skeletal/الهيكلي",
+   "Urinary/البولي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "cerebellum → Nervous",
+   "المخيخ ← العصبي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — optic nerve?",
+   "أي جهاز في الجسم — العصب البصري؟"
+  ],
+  "answers": [
+   "Nervous/العصبي",
+   "Respiratory/التنفسي",
+   "Circulatory/الدوري",
+   "Digestive/الهضمي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "optic nerve → Nervous",
+   "العصب البصري ← العصبي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — skull?",
+   "أي جهاز في الجسم — الجمجمة؟"
+  ],
+  "answers": [
+   "Circulatory/الدوري",
+   "Skeletal/الهيكلي",
+   "Nervous/العصبي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "skull → Skeletal",
+   "الجمجمة ← الهيكلي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — femur?",
+   "أي جهاز في الجسم — عظم الفخذ؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Urinary/البولي",
+   "Nervous/العصبي",
+   "Skeletal/الهيكلي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "femur → Skeletal",
+   "عظم الفخذ ← الهيكلي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — ribs?",
+   "أي جهاز في الجسم — الأضلاع؟"
+  ],
+  "answers": [
+   "Urinary/البولي",
+   "Digestive/الهضمي",
+   "Circulatory/الدوري",
+   "Skeletal/الهيكلي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "ribs → Skeletal",
+   "الأضلاع ← الهيكلي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — vertebrae?",
+   "أي جهاز في الجسم — الفقرات؟"
+  ],
+  "answers": [
+   "Skeletal/الهيكلي",
+   "Urinary/البولي",
+   "Digestive/الهضمي",
+   "Respiratory/التنفسي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "vertebrae → Skeletal",
+   "الفقرات ← الهيكلي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — kneecap?",
+   "أي جهاز في الجسم — الرضفة؟"
+  ],
+  "answers": [
+   "Urinary/البولي",
+   "Nervous/العصبي",
+   "Skeletal/الهيكلي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "kneecap → Skeletal",
+   "الرضفة ← الهيكلي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — kidneys?",
+   "أي جهاز في الجسم — الكليتان؟"
+  ],
+  "answers": [
+   "Urinary/البولي",
+   "Skeletal/الهيكلي",
+   "Nervous/العصبي",
+   "Digestive/الهضمي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "kidneys → Urinary",
+   "الكليتان ← البولي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — urinary bladder?",
+   "أي جهاز في الجسم — المثانة البولية؟"
+  ],
+  "answers": [
+   "Digestive/الهضمي",
+   "Circulatory/الدوري",
+   "Skeletal/الهيكلي",
+   "Urinary/البولي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "urinary bladder → Urinary",
+   "المثانة البولية ← البولي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — ureters?",
+   "أي جهاز في الجسم — الحالبان؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Circulatory/الدوري",
+   "Urinary/البولي",
+   "Nervous/العصبي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "ureters → Urinary",
+   "الحالبان ← البولي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — urethra?",
+   "أي جهاز في الجسم — الإحليل؟"
+  ],
+  "answers": [
+   "Urinary/البولي",
+   "Skeletal/الهيكلي",
+   "Respiratory/التنفسي",
+   "Nervous/العصبي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "urethra → Urinary",
+   "الإحليل ← البولي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which body system — nephrons?",
+   "أي جهاز في الجسم — الوحدات الكلوية؟"
+  ],
+  "answers": [
+   "Respiratory/التنفسي",
+   "Urinary/البولي",
+   "Digestive/الهضمي",
+   "Nervous/العصبي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "nephrons → Urinary",
+   "الوحدات الكلوية ← البولي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — our home planet?",
+   "أي جرم فضائي — كوكبنا؟"
+  ],
+  "answers": [
+   "Earth/الأرض",
+   "Mercury/عطارد",
+   "Jupiter/المشتري",
+   "Mars/المريخ"
+  ],
+  "correct": 0,
+  "explanation": [
+   "our home planet → Earth",
+   "كوكبنا ← الأرض"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — third planet from the Sun?",
+   "أي جرم فضائي — الكوكب الثالث من الشمس؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Earth/الأرض",
+   "Jupiter/المشتري",
+   "Mercury/عطارد"
+  ],
+  "correct": 1,
+  "explanation": [
+   "third planet from the Sun → Earth",
+   "الكوكب الثالث من الشمس ← الأرض"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Africa?",
+   "أي جرم فضائي — كوكب يضم أفريقيا؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Sun/الشمس",
+   "Earth/الأرض",
+   "Mercury/عطارد"
+  ],
+  "correct": 2,
+  "explanation": [
+   "planet with Africa → Earth",
+   "كوكب يضم أفريقيا ← الأرض"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with the Pacific Ocean?",
+   "أي جرم فضائي — كوكب يضم المحيط الهادئ؟"
+  ],
+  "answers": [
+   "Mercury/عطارد",
+   "Sun/الشمس",
+   "Saturn/زحل",
+   "Earth/الأرض"
+  ],
+  "correct": 3,
+  "explanation": [
+   "planet with the Pacific Ocean → Earth",
+   "كوكب يضم المحيط الهادئ ← الأرض"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet orbited by our Moon?",
+   "أي جرم فضائي — الكوكب الذي يدور حوله قمرنا؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Saturn/زحل",
+   "Earth/الأرض",
+   "Mars/المريخ"
+  ],
+  "correct": 2,
+  "explanation": [
+   "planet orbited by our Moon → Earth",
+   "الكوكب الذي يدور حوله قمرنا ← الأرض"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — the red planet?",
+   "أي جرم فضائي — الكوكب الأحمر؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Jupiter/المشتري",
+   "Mars/المريخ",
+   "Mercury/عطارد"
+  ],
+  "correct": 2,
+  "explanation": [
+   "the red planet → Mars",
+   "الكوكب الأحمر ← المريخ"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — fourth planet?",
+   "أي جرم فضائي — الكوكب الرابع؟"
+  ],
+  "answers": [
+   "Earth/الأرض",
+   "Sun/الشمس",
+   "Mars/المريخ",
+   "Mercury/عطارد"
+  ],
+  "correct": 2,
+  "explanation": [
+   "fourth planet → Mars",
+   "الكوكب الرابع ← المريخ"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Phobos?",
+   "أي جرم فضائي — كوكب يدور حوله فوبوس؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Mars/المريخ",
+   "Saturn/زحل",
+   "Jupiter/المشتري"
+  ],
+  "correct": 1,
+  "explanation": [
+   "planet with Phobos → Mars",
+   "كوكب يدور حوله فوبوس ← المريخ"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Deimos?",
+   "أي جرم فضائي — كوكب يدور حوله ديموس؟"
+  ],
+  "answers": [
+   "Earth/الأرض",
+   "Mars/المريخ",
+   "Jupiter/المشتري",
+   "Saturn/زحل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "planet with Deimos → Mars",
+   "كوكب يدور حوله ديموس ← المريخ"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — home of Olympus Mons?",
+   "أي جرم فضائي — موطن جبل أوليمبوس؟"
+  ],
+  "answers": [
+   "Mercury/عطارد",
+   "Mars/المريخ",
+   "Earth/الأرض",
+   "Jupiter/المشتري"
+  ],
+  "correct": 1,
+  "explanation": [
+   "home of Olympus Mons → Mars",
+   "موطن جبل أوليمبوس ← المريخ"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — largest planet?",
+   "أي جرم فضائي — أكبر كوكب؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Earth/الأرض",
+   "Jupiter/المشتري",
+   "Mercury/عطارد"
+  ],
+  "correct": 2,
+  "explanation": [
+   "largest planet → Jupiter",
+   "أكبر كوكب ← المشتري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — fifth planet?",
+   "أي جرم فضائي — الكوكب الخامس؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Sun/الشمس",
+   "Earth/الأرض",
+   "Jupiter/المشتري"
+  ],
+  "correct": 3,
+  "explanation": [
+   "fifth planet → Jupiter",
+   "الكوكب الخامس ← المشتري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — Great Red Spot?",
+   "أي جرم فضائي — البقعة الحمراء العظيمة؟"
+  ],
+  "answers": [
+   "Earth/الأرض",
+   "Jupiter/المشتري",
+   "Saturn/زحل",
+   "Mercury/عطارد"
+  ],
+  "correct": 1,
+  "explanation": [
+   "Great Red Spot → Jupiter",
+   "البقعة الحمراء العظيمة ← المشتري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Europa?",
+   "أي جرم فضائي — كوكب يدور حوله يوروبا؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Mercury/عطارد",
+   "Jupiter/المشتري",
+   "Earth/الأرض"
+  ],
+  "correct": 2,
+  "explanation": [
+   "planet with Europa → Jupiter",
+   "كوكب يدور حوله يوروبا ← المشتري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Ganymede?",
+   "أي جرم فضائي — كوكب يدور حوله غانيميد؟"
+  ],
+  "answers": [
+   "Earth/الأرض",
+   "Mercury/عطارد",
+   "Sun/الشمس",
+   "Jupiter/المشتري"
+  ],
+  "correct": 3,
+  "explanation": [
+   "planet with Ganymede → Jupiter",
+   "كوكب يدور حوله غانيميد ← المشتري"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — sixth planet?",
+   "أي جرم فضائي — الكوكب السادس؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Earth/الأرض",
+   "Saturn/زحل",
+   "Mercury/عطارد"
+  ],
+  "correct": 2,
+  "explanation": [
+   "sixth planet → Saturn",
+   "الكوكب السادس ← زحل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — second largest planet?",
+   "أي جرم فضائي — ثاني أكبر كوكب؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Jupiter/المشتري",
+   "Mars/المريخ",
+   "Sun/الشمس"
+  ],
+  "correct": 0,
+  "explanation": [
+   "second largest planet → Saturn",
+   "ثاني أكبر كوكب ← زحل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — most prominent ring system?",
+   "أي جرم فضائي — أوضح نظام حلقات؟"
+  ],
+  "answers": [
+   "Mercury/عطارد",
+   "Earth/الأرض",
+   "Mars/المريخ",
+   "Saturn/زحل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "most prominent ring system → Saturn",
+   "أوضح نظام حلقات ← زحل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with Titan?",
+   "أي جرم فضائي — كوكب يدور حوله تيتان؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Mercury/عطارد",
+   "Sun/الشمس",
+   "Mars/المريخ"
+  ],
+  "correct": 0,
+  "explanation": [
+   "planet with Titan → Saturn",
+   "كوكب يدور حوله تيتان ← زحل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — least dense planet?",
+   "أي جرم فضائي — أقل الكواكب كثافة؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Mercury/عطارد",
+   "Jupiter/المشتري",
+   "Saturn/زحل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "least dense planet → Saturn",
+   "أقل الكواكب كثافة ← زحل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — smallest planet?",
+   "أي جرم فضائي — أصغر كوكب؟"
+  ],
+  "answers": [
+   "Mercury/عطارد",
+   "Saturn/زحل",
+   "Earth/الأرض",
+   "Jupiter/المشتري"
+  ],
+  "correct": 0,
+  "explanation": [
+   "smallest planet → Mercury",
+   "أصغر كوكب ← عطارد"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — closest planet to the Sun?",
+   "أي جرم فضائي — أقرب كوكب للشمس؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Saturn/زحل",
+   "Mercury/عطارد",
+   "Jupiter/المشتري"
+  ],
+  "correct": 2,
+  "explanation": [
+   "closest planet to the Sun → Mercury",
+   "أقرب كوكب للشمس ← عطارد"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — shortest planetary year?",
+   "أي جرم فضائي — أقصر سنة كوكبية؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Jupiter/المشتري",
+   "Mercury/عطارد",
+   "Earth/الأرض"
+  ],
+  "correct": 2,
+  "explanation": [
+   "shortest planetary year → Mercury",
+   "أقصر سنة كوكبية ← عطارد"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — first planet from the Sun?",
+   "أي جرم فضائي — أول كوكب من الشمس؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Sun/الشمس",
+   "Saturn/زحل",
+   "Mercury/عطارد"
+  ],
+  "correct": 3,
+  "explanation": [
+   "first planet from the Sun → Mercury",
+   "أول كوكب من الشمس ← عطارد"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — planet with an 88 Earth day year?",
+   "أي جرم فضائي — سنة كوكبية من ٨٨ يوما أرضيا؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Mars/المريخ",
+   "Jupiter/المشتري",
+   "Mercury/عطارد"
+  ],
+  "correct": 3,
+  "explanation": [
+   "planet with an 88 Earth day year → Mercury",
+   "سنة كوكبية من ٨٨ يوما أرضيا ← عطارد"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — nearest star?",
+   "أي جرم فضائي — أقرب نجم؟"
+  ],
+  "answers": [
+   "Mars/المريخ",
+   "Saturn/زحل",
+   "Earth/الأرض",
+   "Sun/الشمس"
+  ],
+  "correct": 3,
+  "explanation": [
+   "nearest star → Sun",
+   "أقرب نجم ← الشمس"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — center of our solar system?",
+   "أي جرم فضائي — مركز مجموعتنا الشمسية؟"
+  ],
+  "answers": [
+   "Jupiter/المشتري",
+   "Sun/الشمس",
+   "Mercury/عطارد",
+   "Earth/الأرض"
+  ],
+  "correct": 1,
+  "explanation": [
+   "center of our solar system → Sun",
+   "مركز مجموعتنا الشمسية ← الشمس"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — source of daylight?",
+   "أي جرم فضائي — مصدر ضوء النهار؟"
+  ],
+  "answers": [
+   "Saturn/زحل",
+   "Sun/الشمس",
+   "Jupiter/المشتري",
+   "Earth/الأرض"
+  ],
+  "correct": 1,
+  "explanation": [
+   "source of daylight → Sun",
+   "مصدر ضوء النهار ← الشمس"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — star Earth orbits?",
+   "أي جرم فضائي — النجم الذي تدور حوله الأرض؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Earth/الأرض",
+   "Mercury/عطارد",
+   "Saturn/زحل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "star Earth orbits → Sun",
+   "النجم الذي تدور حوله الأرض ← الشمس"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Which space object — largest body in our solar system?",
+   "أي جرم فضائي — أكبر جرم في مجموعتنا الشمسية؟"
+  ],
+  "answers": [
+   "Sun/الشمس",
+   "Saturn/زحل",
+   "Earth/الأرض",
+   "Mars/المريخ"
+  ],
+  "correct": 0,
+  "explanation": [
+   "largest body in our solar system → Sun",
+   "أكبر جرم في مجموعتنا الشمسية ← الشمس"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — seesaw?",
+   "حدد الآلة البسيطة — أرجوحة التوازن؟"
+  ],
+  "answers": [
+   "Lever/رافعة",
+   "Screw/برغي",
+   "Inclined plane/سطح مائل",
+   "Wheel and axle/عجلة ومحور"
+  ],
+  "correct": 0,
+  "explanation": [
+   "seesaw → Lever",
+   "أرجوحة التوازن ← رافعة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — crowbar?",
+   "حدد الآلة البسيطة — عتلة؟"
+  ],
+  "answers": [
+   "Inclined plane/سطح مائل",
+   "Wedge/إسفين",
+   "Pulley/بكرة",
+   "Lever/رافعة"
+  ],
+  "correct": 3,
+  "explanation": [
+   "crowbar → Lever",
+   "عتلة ← رافعة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — bottle opener?",
+   "حدد الآلة البسيطة — فتاحة أغطية الزجاجات؟"
+  ],
+  "answers": [
+   "Inclined plane/سطح مائل",
+   "Pulley/بكرة",
+   "Lever/رافعة",
+   "Screw/برغي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "bottle opener → Lever",
+   "فتاحة أغطية الزجاجات ← رافعة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — tweezers?",
+   "حدد الآلة البسيطة — ملقط؟"
+  ],
+  "answers": [
+   "Lever/رافعة",
+   "Wedge/إسفين",
+   "Pulley/بكرة",
+   "Screw/برغي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "tweezers → Lever",
+   "ملقط ← رافعة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — claw pulling a nail?",
+   "حدد الآلة البسيطة — مخلب مطرقة ينزع مسمارا؟"
+  ],
+  "answers": [
+   "Lever/رافعة",
+   "Wedge/إسفين",
+   "Inclined plane/سطح مائل",
+   "Screw/برغي"
+  ],
+  "correct": 0,
+  "explanation": [
+   "claw pulling a nail → Lever",
+   "مخلب مطرقة ينزع مسمارا ← رافعة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — flagpole rope wheel?",
+   "حدد الآلة البسيطة — عجلة حبل العلم؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Lever/رافعة",
+   "Screw/برغي",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "flagpole rope wheel → Pulley",
+   "عجلة حبل العلم ← بكرة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — well rope wheel?",
+   "حدد الآلة البسيطة — عجلة حبل البئر؟"
+  ],
+  "answers": [
+   "Wedge/إسفين",
+   "Pulley/بكرة",
+   "Screw/برغي",
+   "Lever/رافعة"
+  ],
+  "correct": 1,
+  "explanation": [
+   "well rope wheel → Pulley",
+   "عجلة حبل البئر ← بكرة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — crane cable wheel?",
+   "حدد الآلة البسيطة — عجلة حبل الرافعة؟"
+  ],
+  "answers": [
+   "Screw/برغي",
+   "Pulley/بكرة",
+   "Wheel and axle/عجلة ومحور",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "crane cable wheel → Pulley",
+   "عجلة حبل الرافعة ← بكرة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — grooved wheel lifting a bucket by rope?",
+   "حدد الآلة البسيطة — عجلة محززة ترفع دلوا بحبل؟"
+  ],
+  "answers": [
+   "Screw/برغي",
+   "Wheel and axle/عجلة ومحور",
+   "Inclined plane/سطح مائل",
+   "Pulley/بكرة"
+  ],
+  "correct": 3,
+  "explanation": [
+   "grooved wheel lifting a bucket by rope → Pulley",
+   "عجلة محززة ترفع دلوا بحبل ← بكرة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — curtain cord wheel?",
+   "حدد الآلة البسيطة — عجلة حبل الستارة؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Wedge/إسفين",
+   "Inclined plane/سطح مائل",
+   "Wheel and axle/عجلة ومحور"
+  ],
+  "correct": 0,
+  "explanation": [
+   "curtain cord wheel → Pulley",
+   "عجلة حبل الستارة ← بكرة"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — axe blade?",
+   "حدد الآلة البسيطة — شفرة فأس؟"
+  ],
+  "answers": [
+   "Wheel and axle/عجلة ومحور",
+   "Wedge/إسفين",
+   "Inclined plane/سطح مائل",
+   "Pulley/بكرة"
+  ],
+  "correct": 1,
+  "explanation": [
+   "axe blade → Wedge",
+   "شفرة فأس ← إسفين"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — knife edge?",
+   "حدد الآلة البسيطة — حد سكين؟"
+  ],
+  "answers": [
+   "Wedge/إسفين",
+   "Screw/برغي",
+   "Lever/رافعة",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "knife edge → Wedge",
+   "حد سكين ← إسفين"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — doorstop wedge?",
+   "حدد الآلة البسيطة — وتد باب؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Screw/برغي",
+   "Wheel and axle/عجلة ومحور",
+   "Wedge/إسفين"
+  ],
+  "correct": 3,
+  "explanation": [
+   "doorstop wedge → Wedge",
+   "وتد باب ← إسفين"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — chisel tip?",
+   "حدد الآلة البسيطة — رأس إزميل؟"
+  ],
+  "answers": [
+   "Wheel and axle/عجلة ومحور",
+   "Wedge/إسفين",
+   "Pulley/بكرة",
+   "Screw/برغي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "chisel tip → Wedge",
+   "رأس إزميل ← إسفين"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — nail tip?",
+   "حدد الآلة البسيطة — طرف مسمار؟"
+  ],
+  "answers": [
+   "Screw/برغي",
+   "Wheel and axle/عجلة ومحور",
+   "Pulley/بكرة",
+   "Wedge/إسفين"
+  ],
+  "correct": 3,
+  "explanation": [
+   "nail tip → Wedge",
+   "طرف مسمار ← إسفين"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — wheelchair ramp?",
+   "حدد الآلة البسيطة — منحدر كرسي متحرك؟"
+  ],
+  "answers": [
+   "Wheel and axle/عجلة ومحور",
+   "Lever/رافعة",
+   "Inclined plane/سطح مائل",
+   "Screw/برغي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "wheelchair ramp → Inclined plane",
+   "منحدر كرسي متحرك ← سطح مائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — loading ramp?",
+   "حدد الآلة البسيطة — منحدر تحميل؟"
+  ],
+  "answers": [
+   "Wedge/إسفين",
+   "Screw/برغي",
+   "Wheel and axle/عجلة ومحور",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "loading ramp → Inclined plane",
+   "منحدر تحميل ← سطح مائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — playground slide?",
+   "حدد الآلة البسيطة — زحليقة؟"
+  ],
+  "answers": [
+   "Wheel and axle/عجلة ومحور",
+   "Wedge/إسفين",
+   "Lever/رافعة",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 3,
+  "explanation": [
+   "playground slide → Inclined plane",
+   "زحليقة ← سطح مائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — sloping road?",
+   "حدد الآلة البسيطة — طريق منحدر؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Screw/برغي",
+   "Inclined plane/سطح مائل",
+   "Wedge/إسفين"
+  ],
+  "correct": 2,
+  "explanation": [
+   "sloping road → Inclined plane",
+   "طريق منحدر ← سطح مائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — sloped plank for lifting boxes?",
+   "حدد الآلة البسيطة — لوح مائل لرفع الصناديق؟"
+  ],
+  "answers": [
+   "Wheel and axle/عجلة ومحور",
+   "Screw/برغي",
+   "Inclined plane/سطح مائل",
+   "Pulley/بكرة"
+  ],
+  "correct": 2,
+  "explanation": [
+   "sloped plank for lifting boxes → Inclined plane",
+   "لوح مائل لرفع الصناديق ← سطح مائل"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — threaded bolt?",
+   "حدد الآلة البسيطة — مسمار ملولب؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Screw/برغي",
+   "Wedge/إسفين",
+   "Lever/رافعة"
+  ],
+  "correct": 1,
+  "explanation": [
+   "threaded bolt → Screw",
+   "مسمار ملولب ← برغي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — jar lid threads?",
+   "حدد الآلة البسيطة — سن غطاء مرطبان؟"
+  ],
+  "answers": [
+   "Inclined plane/سطح مائل",
+   "Wheel and axle/عجلة ومحور",
+   "Lever/رافعة",
+   "Screw/برغي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "jar lid threads → Screw",
+   "سن غطاء مرطبان ← برغي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — corkscrew spiral?",
+   "حدد الآلة البسيطة — لولب فتاحة الفلين؟"
+  ],
+  "answers": [
+   "Lever/رافعة",
+   "Inclined plane/سطح مائل",
+   "Screw/برغي",
+   "Pulley/بكرة"
+  ],
+  "correct": 2,
+  "explanation": [
+   "corkscrew spiral → Screw",
+   "لولب فتاحة الفلين ← برغي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — spiral ramp around a cylinder?",
+   "حدد الآلة البسيطة — سطح مائل يلتف حول أسطوانة؟"
+  ],
+  "answers": [
+   "Wedge/إسفين",
+   "Inclined plane/سطح مائل",
+   "Wheel and axle/عجلة ومحور",
+   "Screw/برغي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "spiral ramp around a cylinder → Screw",
+   "سطح مائل يلتف حول أسطوانة ← برغي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — threaded light bulb base?",
+   "حدد الآلة البسيطة — قاعدة مصباح ملولبة؟"
+  ],
+  "answers": [
+   "Inclined plane/سطح مائل",
+   "Wedge/إسفين",
+   "Pulley/بكرة",
+   "Screw/برغي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "threaded light bulb base → Screw",
+   "قاعدة مصباح ملولبة ← برغي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — round doorknob?",
+   "حدد الآلة البسيطة — مقبض باب دوار؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Lever/رافعة",
+   "Wheel and axle/عجلة ومحور",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 2,
+  "explanation": [
+   "round doorknob → Wheel and axle",
+   "مقبض باب دوار ← عجلة ومحور"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — steering wheel?",
+   "حدد الآلة البسيطة — مقود سيارة؟"
+  ],
+  "answers": [
+   "Screw/برغي",
+   "Wedge/إسفين",
+   "Wheel and axle/عجلة ومحور",
+   "Pulley/بكرة"
+  ],
+  "correct": 2,
+  "explanation": [
+   "steering wheel → Wheel and axle",
+   "مقود سيارة ← عجلة ومحور"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — bicycle front wheel?",
+   "حدد الآلة البسيطة — عجلة دراجة أمامية؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Wedge/إسفين",
+   "Lever/رافعة",
+   "Wheel and axle/عجلة ومحور"
+  ],
+  "correct": 3,
+  "explanation": [
+   "bicycle front wheel → Wheel and axle",
+   "عجلة دراجة أمامية ← عجلة ومحور"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — screwdriver handle with shaft?",
+   "حدد الآلة البسيطة — مقبض مفك وساقه؟"
+  ],
+  "answers": [
+   "Wedge/إسفين",
+   "Screw/برغي",
+   "Wheel and axle/عجلة ومحور",
+   "Inclined plane/سطح مائل"
+  ],
+  "correct": 2,
+  "explanation": [
+   "screwdriver handle with shaft → Wheel and axle",
+   "مقبض مفك وساقه ← عجلة ومحور"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Identify the simple machine — pizza cutter wheel?",
+   "حدد الآلة البسيطة — عجلة قاطع البيتزا؟"
+  ],
+  "answers": [
+   "Pulley/بكرة",
+   "Screw/برغي",
+   "Inclined plane/سطح مائل",
+   "Wheel and axle/عجلة ومحور"
+  ],
+  "correct": 3,
+  "explanation": [
+   "pizza cutter wheel → Wheel and axle",
+   "عجلة قاطع البيتزا ← عجلة ومحور"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — date palm?",
+   "الدور في النظام البيئي — نخلة؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 0,
+  "explanation": [
+   "date palm → Producer by photosynthesis",
+   "نخلة ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — grass?",
+   "الدور في النظام البيئي — عشب؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 0,
+  "explanation": [
+   "grass → Producer by photosynthesis",
+   "عشب ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — cactus?",
+   "الدور في النظام البيئي — صبار؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 2,
+  "explanation": [
+   "cactus → Producer by photosynthesis",
+   "صبار ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — olive tree?",
+   "الدور في النظام البيئي — شجرة زيتون؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "olive tree → Producer by photosynthesis",
+   "شجرة زيتون ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — mangrove tree?",
+   "الدور في النظام البيئي — شجرة قرم؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 1,
+  "explanation": [
+   "mangrove tree → Producer by photosynthesis",
+   "شجرة قرم ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — wheat plant?",
+   "الدور في النظام البيئي — نبات القمح؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "wheat plant → Producer by photosynthesis",
+   "نبات القمح ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — green algae?",
+   "الدور في النظام البيئي — طحالب خضراء؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "green algae → Producer by photosynthesis",
+   "طحالب خضراء ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — sunflower?",
+   "الدور في النظام البيئي — دوار الشمس؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "sunflower → Producer by photosynthesis",
+   "دوار الشمس ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — acacia?",
+   "الدور في النظام البيئي — أكاسيا؟"
+  ],
+  "answers": [
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي"
+  ],
+  "correct": 3,
+  "explanation": [
+   "acacia → Producer by photosynthesis",
+   "أكاسيا ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — sea grass?",
+   "الدور في النظام البيئي — عشب بحري؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "sea grass → Producer by photosynthesis",
+   "عشب بحري ← منتج بالبناء الضوئي"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — camel?",
+   "الدور في النظام البيئي — جمل؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "camel → Herbivore",
+   "جمل ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — gazelle?",
+   "الدور في النظام البيئي — غزال؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 2,
+  "explanation": [
+   "gazelle → Herbivore",
+   "غزال ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — rabbit?",
+   "الدور في النظام البيئي — أرنب؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل"
+  ],
+  "correct": 2,
+  "explanation": [
+   "rabbit → Herbivore",
+   "أرنب ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — sheep?",
+   "الدور في النظام البيئي — خروف؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "sheep → Herbivore",
+   "خروف ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — goat?",
+   "الدور في النظام البيئي — ماعز؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "goat → Herbivore",
+   "ماعز ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — cow?",
+   "الدور في النظام البيئي — بقرة؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 3,
+  "explanation": [
+   "cow → Herbivore",
+   "بقرة ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — horse?",
+   "الدور في النظام البيئي — حصان؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "horse → Herbivore",
+   "حصان ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — zebra?",
+   "الدور في النظام البيئي — حمار وحشي؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل"
+  ],
+  "correct": 1,
+  "explanation": [
+   "zebra → Herbivore",
+   "حمار وحشي ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — giraffe?",
+   "الدور في النظام البيئي — زرافة؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي"
+  ],
+  "correct": 1,
+  "explanation": [
+   "giraffe → Herbivore",
+   "زرافة ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — elephant?",
+   "الدور في النظام البيئي — فيل؟"
+  ],
+  "answers": [
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 1,
+  "explanation": [
+   "elephant → Herbivore",
+   "فيل ← آكل أعشاب"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — lion?",
+   "الدور في النظام البيئي — أسد؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 3,
+  "explanation": [
+   "lion → Carnivore",
+   "أسد ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — tiger?",
+   "الدور في النظام البيئي — ببر؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل"
+  ],
+  "correct": 2,
+  "explanation": [
+   "tiger → Carnivore",
+   "ببر ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — falcon?",
+   "الدور في النظام البيئي — صقر؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 2,
+  "explanation": [
+   "falcon → Carnivore",
+   "صقر ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — cheetah?",
+   "الدور في النظام البيئي — فهد؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 3,
+  "explanation": [
+   "cheetah → Carnivore",
+   "فهد ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — leopard?",
+   "الدور في النظام البيئي — نمر؟"
+  ],
+  "answers": [
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي"
+  ],
+  "correct": 2,
+  "explanation": [
+   "leopard → Carnivore",
+   "نمر ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — snake?",
+   "الدور في النظام البيئي — ثعبان؟"
+  ],
+  "answers": [
+   "Herbivore/آكل أعشاب",
+   "Decomposer/محلل",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Carnivore/آكل لحوم"
+  ],
+  "correct": 3,
+  "explanation": [
+   "snake → Carnivore",
+   "ثعبان ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — owl?",
+   "الدور في النظام البيئي — بومة؟"
+  ],
+  "answers": [
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Herbivore/آكل أعشاب",
+   "Carnivore/آكل لحوم",
+   "Decomposer/محلل"
+  ],
+  "correct": 2,
+  "explanation": [
+   "owl → Carnivore",
+   "بومة ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — crocodile?",
+   "الدور في النظام البيئي — تمساح؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 0,
+  "explanation": [
+   "crocodile → Carnivore",
+   "تمساح ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — great white shark?",
+   "الدور في النظام البيئي — قرش أبيض كبير؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Herbivore/آكل أعشاب",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل"
+  ],
+  "correct": 0,
+  "explanation": [
+   "great white shark → Carnivore",
+   "قرش أبيض كبير ← آكل لحوم"
+  ]
+ },
+ {
+  "subject": "science",
+  "question": [
+   "Role in an ecosystem — spider?",
+   "الدور في النظام البيئي — عنكبوت؟"
+  ],
+  "answers": [
+   "Carnivore/آكل لحوم",
+   "Producer by photosynthesis/منتج بالبناء الضوئي",
+   "Decomposer/محلل",
+   "Herbivore/آكل أعشاب"
+  ],
+  "correct": 0,
+  "explanation": [
+   "spider → Carnivore",
+   "عنكبوت ← آكل لحوم"
+  ]
+ }
+]

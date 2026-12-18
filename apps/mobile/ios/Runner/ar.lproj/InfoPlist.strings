@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "مجلس";
+"NSCameraUsageDescription" = "امسح رمز المجلس القريب أو شارك الفيديو في مجلس خاص مع إمكانية التمويه أو استخدام صورة رمزية.";
+"NSMicrophoneUsageDescription" = "تحدّث مع المدعوين في مجلس خاص عند الضغط للتحدث.";
+"NSLocalNetworkUsageDescription" = "اكتشف المجالس القريبة والعب عبر شبكة واي فاي محلية.";
+"NSBluetoothAlwaysUsageDescription" = "اكتشف المجالس القريبة عبر البلوتوث.";
+"NSContactsUsageDescription" = "ابحث عن أصدقائك عند اختيار مزامنة جهات الاتصال.";

@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+umask 077
+if [[ ! -e .env ]]; then
+    for key in DB_PASSWORD SESSION_KEY PHONE_SALT LIVEKIT_API_KEY LIVEKIT_API_SECRET HOST_SEED PACK_SEED; do
+        printf '%s=%s\n' "$key" "$(openssl rand -hex 32)"
+    done >.env
+fi
+set -a
+source .env
+set +a
+export DATABASE_URL="postgres://postgres:$DB_PASSWORD@127.0.0.1/postgres"
+export ENV=dev REDIS_URL=redis://127.0.0.1
+prepare() {
+    python3 tools/pack-builder/build.py >.majlis-public
+    chmod 755 dist
+    chmod 644 dist/* 
+}
+case "${1:-up}" in
+  packs) prepare ;;
+  up) prepare; docker compose up -d --build --wait ;;
+  rust) docker compose up -d --wait postgres redis; cargo test --locked --workspace ;;
+  test)
+    prepare
+    cargo build --locked -p majlis-engine
+    cd apps/mobile
+    flutter pub get --enforce-lockfile
+    flutter analyze
+    flutter test --dart-define="$(grep PACK_PUBLIC ../../.majlis-public)"
+    ;;
+  android)
+    rustup target add aarch64-linux-android
+    if [[ -z "${CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER:-}" ]]; then
+        ndk="${ANDROID_NDK_HOME:-${ANDROID_HOME:?Set ANDROID_HOME}/ndk/27.0.12077973}"
+        export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$ndk/toolchains/llvm/prebuilt/$(uname -s | tr '[:upper:]' '[:lower:]')-x86_64/bin/aarch64-linux-android26-clang"
+    fi
+    cargo build --locked --release --target aarch64-linux-android -p majlis-engine
+    dir=apps/mobile/android/app/src/main/jniLibs/arm64-v8a
+    mkdir -p "$dir"
+    cp target/aarch64-linux-android/release/libmajlis_engine.so "$dir/"
+    ;;
+  ios)
+    rustup target add aarch64-apple-ios
+    cargo rustc --locked --release --target aarch64-apple-ios -p majlis-engine --lib --crate-type staticlib
+    ;;
+  run)
+    prepare
+    shift
+    cd apps/mobile
+    flutter pub get --enforce-lockfile
+    flutter run --dart-define="$(grep PACK_PUBLIC ../../.majlis-public)" --dart-define="$(grep HOST_PUBLIC ../../.majlis-public)" "$@"
+    ;;
+  *) echo 'usage: tools/dev up|packs|rust|android|ios|test|run' >&2; exit 2 ;;
+esac
