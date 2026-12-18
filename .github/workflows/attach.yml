@@ -1,0 +1,20 @@
+name: Attach Majlis Android v2.0.0
+on:
+  push:
+    branches: [attach-android-v2.0.0]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the published binary and attach it to the prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fsSL https://raw.githubusercontent.com/Artificialunboxed/Majlis/0b59e2bf41c2a59a958e975e3344593b602c8f4b/Majlis-2.0.apk -o Majlis-2.0.apk
+          echo '887cd6d483bb47fa7cffc6514435a8c21d62cb2a6a9e5e6913a0ad0795697cea  Majlis-2.0.apk' > Majlis-2.0.apk.sha256
+          sha256sum -c Majlis-2.0.apk.sha256
+          gh release upload v2.0.0 Majlis-2.0.apk Majlis-2.0.apk.sha256 --repo "$GITHUB_REPOSITORY"
